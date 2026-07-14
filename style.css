@@ -1,0 +1,121 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(135deg,#1e3a8a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* Sections */
+
+.section{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.section h2{
+    color:#1e3a8a;
+    margin-bottom:20px;
+    border-bottom:3px solid #2563eb;
+    padding-bottom:10px;
+}
+
+/* Images */
+
+.section img{
+    width:100%;
+    max-width:800px;
+    display:block;
+    margin:20px auto;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* Lists */
+
+.section ul{
+    padding-left:25px;
+}
+
+.section li{
+    margin-bottom:10px;
+}
+
+/* STL Download Links */
+
+.section a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.section a:hover{
+    color:#1e3a8a;
+    text-decoration:underline;
+}
+
+/* Working Flow */
+
+.flow{
+    text-align:center;
+    font-size:20px;
+    font-weight:500;
+    color:#1e3a8a;
+    line-height:2;
+}
+
+/* Footer */
+
+footer{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .section{
+        width:95%;
+        padding:20px;
+    }
+
+    .flow{
+        font-size:16px;
+    }
+}
